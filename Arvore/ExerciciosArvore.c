@@ -72,7 +72,7 @@ int eh_cheia(Arv *a) {
     return eh_cheia(a->esq) && eh_cheia(a->dir);
 }
 
-// Ex 9 - perfeita: n == 2^(h+1) - 1 <--- lembrar formula para prova do Dias
+// Ex 9 - perfeita: n == 2^(h+1) - 1 <--- lembrar formula pra prova do Dias
 int eh_perfeita(Arv *a) {
     int h = altura(a);
     int n = conta_nos(a);
